@@ -1,0 +1,17 @@
+Project: MCP Demo Showcase
+Team: Platform Engineering
+Date: 2025
+
+Goals:
+- Demonstrate Model Context Protocol (MCP) capabilities
+- Show how AI assistants can interact with local tools
+- File reading and database querying via MCP tools
+
+Key Features:
+1. read_file      — reads any local text file
+2. query_database — runs SELECT queries on SQLite
+
+Notes:
+- Transport: stdio
+- Built with TypeScript MCP SDK
+- Great for local AI assistant integrations
